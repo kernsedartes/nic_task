@@ -1,0 +1,5 @@
+aio-pika>=9.4,<10
+protobuf>=4.25,<6
+grpcio-tools>=1.62,<2
+PyYAML>=6,<7
+pytest>=8,<9

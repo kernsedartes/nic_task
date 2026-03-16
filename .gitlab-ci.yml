@@ -1,0 +1,12 @@
+stages:
+  - test
+
+python-tests:
+  stage: test
+  image: python:3.11
+  before_script:
+    - python -m pip install --upgrade pip
+    - pip install -r server/requirements.txt -r client/requirements.txt
+    - pip install -e server -e client
+  script:
+    - PYTHONPATH=. pytest --import-mode=importlib server/tests client/tests

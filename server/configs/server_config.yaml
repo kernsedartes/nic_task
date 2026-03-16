@@ -1,0 +1,8 @@
+broker_host: localhost
+broker_port: 5672
+requests_exchange_name: requests_exchange
+requests_queue_name: requests_queue
+reconnect_interval_seconds: 5
+logging:
+  level: INFO
+  file_path: logs/server.log

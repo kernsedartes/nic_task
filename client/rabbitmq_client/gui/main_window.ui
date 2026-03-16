@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>720</width><height>520</height></rect>
+  </property>
+  <property name="windowTitle"><string>RabbitMQ Client</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="topLayout">
+      <item><widget class="QLabel" name="label"><property name="text"><string>Число:</string></property></widget></item>
+      <item><widget class="QSpinBox" name="number_input"><property name="minimum"><number>-1000000</number></property><property name="maximum"><number>1000000</number></property></widget></item>
+      <item><widget class="QLabel" name="label_2"><property name="text"><string>Время обработки:</string></property></widget></item>
+      <item><widget class="QDoubleSpinBox" name="process_time_input"><property name="decimals"><number>2</number></property><property name="maximum"><double>600.000000000000000</double></property><property name="singleStep"><double>0.500000000000000</double></property></widget></item>
+      <item><widget class="QPushButton" name="send_button"><property name="text"><string>Отправить</string></property></widget></item>
+      <item><widget class="QPushButton" name="cancel_button"><property name="text"><string>Отменить</string></property></widget></item>
+     </layout>
+    </item>
+    <item><widget class="QLabel" name="status_label"><property name="text"><string>Статус</string></property></widget></item>
+    <item><widget class="QLabel" name="progress_label"><property name="text"><string>Идет обработка запроса...</string></property></widget></item>
+    <item><widget class="QLabel" name="result_label"><property name="text"><string>Ответ: —</string></property></widget></item>
+    <item><widget class="QPlainTextEdit" name="log_output"><property name="readOnly"><bool>true</bool></property></widget></item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry"><rect><x>0</x><y>0</y><width>720</width><height>26</height></rect></property>
+   <widget class="QMenu" name="menuSettings"><property name="title"><string>Настройки</string></property>
+    <addaction name="settings_action"/>
+   </widget>
+   <addaction name="menuSettings"/>
+  </widget>
+  <action name="settings_action"><property name="text"><string>Открыть настройки</string></property></action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
